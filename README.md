@@ -12,9 +12,9 @@ I build the AI layer of EBA, Turkey's national learning platform (~15M users): L
 
 | Project | What it does |
 | --- | --- |
-| [**Model Maestro**](https://github.com/skymoonsun/model-maestro) | LLM gateway for Ollama, vLLM and OpenAI-compatible providers: load balancing, fallback chains, per-user limits and an admin dashboard. |
+| [**Model&nbsp;Maestro**](https://github.com/skymoonsun/model-maestro) | LLM gateway for Ollama, vLLM and OpenAI-compatible providers: load balancing, fallback chains, per-user limits and an admin dashboard. |
 | [**Pilgrim**](https://github.com/skymoonsun/pilgrim) | Config-driven web scraping service. Describe what you want in plain language and AI writes the selectors. |
-| [**Translation Bundle**](https://github.com/skymoonsun/translation-bundle) | Symfony bundle that reads translations from a CDN or Redis, so texts change without a deployment. |
+| [**Translation&nbsp;Bundle**](https://github.com/skymoonsun/translation-bundle) | Symfony bundle that reads translations from a CDN or Redis, so texts change without a deployment. |
 
 ### Products
 
@@ -24,7 +24,7 @@ I build the AI layer of EBA, Turkey's national learning platform (~15M users): L
 | [**SayVo**](https://sayvoapp.com) | Expense tracker you talk to: one spoken sentence becomes saved expenses. Coming soon to the App Store and Google Play. |
 | [**RAGify**](https://ragify.app) | Turns documents into knowledge bases and MCP servers that Claude, Cursor and other AI tools can query. |
 | [**Meedle**](https://meedle.me) | Finds a fair meeting point for a group of friends using routing and public transport data. |
-| [**Indie Trackr**](https://indietrackr.app) | Social listening for indie game studios across Steam, Reddit, YouTube and Twitch. |
+| [**Indie&nbsp;Trackr**](https://indietrackr.app) | Social listening for indie game studios across Steam, Reddit, YouTube and Twitch. |
 
 ### Tech stack
 
